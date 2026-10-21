@@ -978,6 +978,8 @@ Match with regexs:
 
 ## Changelog
 
+* December, 2026:
+  * `str:concat` accepts numbers as arguments, in addition to strings. They are printed to their string representation using `princ-to-string`. Passing in other objects still fails.
 * November, 2026:
   * optimized `split` (two orders of magnitude faster) when the separator is a character (or a string of one character).
 * September, 2025:
